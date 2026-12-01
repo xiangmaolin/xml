@@ -85,8 +85,17 @@
 #langgenius/dify-sandbox:0.2.15    
 
 # 监控
-prom/prometheus:v2.53.0
-grafana/grafana:11.2.0
-prom/node-exporter:v1.8.2
-prom/mysqld-exporter:v0.15.1
-oliver006/redis_exporter:v1.62.0
+#prom/prometheus:v2.53.0
+#grafana/grafana:11.2.0
+#prom/node-exporter:v1.8.2
+#prom/mysqld-exporter:v0.15.1
+#oliver006/redis_exporter:v1.62.0
+
+# els相关
+docker.elastic.co/elasticsearch/elasticsearch:8.13.4
+docker.io/library/elasticsearch:8.13.4
+docker.io/library/kibana:8.13.4
+docker.elastic.co/beats/filebeat:8.13.4
+swr.cn-east-2.myhuaweicloud.com/kuboard/kuboard:v4         
+swr.cn-east-2.myhuaweicloud.com/kuboard/mariadb:11.3.2-jammy
+
